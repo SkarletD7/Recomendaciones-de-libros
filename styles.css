@@ -1,0 +1,55 @@
+body {
+font-family: Arial, sans-serif;
+background-color: #f9f9f9;
+margin: 0;
+color: #333;
+}
+
+
+header {
+background-color: #8c41ee;
+color: white;
+text-align: center;
+padding: 1rem 0;
+}
+
+
+main {
+width: 90%;
+max-width: 600px;
+margin: 20px auto;
+}
+
+
+.libro {
+background: white;
+padding: 15px;
+margin-bottom: 15px;
+border-radius: 8px;
+box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+
+.libro h2 {
+color: #8f5dfa;
+margin-bottom: 5px;
+}
+
+
+.libro a {
+display: inline-block;
+margin-top: 10px;
+text-decoration: none;
+background: #9c62ec;
+color: white;
+padding: 6px 12px;
+border-radius: 4px;
+}
+
+
+footer {
+text-align: center;
+padding: 1rem 0;
+color: #777;
+font-size: 0.9rem;
+}
